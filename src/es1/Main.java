@@ -2,7 +2,7 @@ package es1;
 
 import java.util.Scanner;
 
-public class Main {
+class Main {
 
     public static boolean stringaPariDispari (String PariDispari){
         if (PariDispari.length()%2 == 0){
